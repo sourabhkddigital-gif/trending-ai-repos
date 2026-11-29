@@ -7,30 +7,30 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-11-28
+### 🔥 AI repos trending today · 2026-11-29
 
 12 of 16 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)<br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slas…</sub> | Python | 1,608 | 26,586 | `ai-security` `anthropic` `application-security` `bug-bounty` |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | Shell | 922 | 328,629 | `ai` `brainstorming` `coding` `obra` |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)<br><sub>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/</sub> | Python | 666 | 67,194 | – |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind)<br><sub>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</sub> | Python | 660 | 72,379 | `artificial-intelligence` `large-language-model` |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)<br><sub>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data …</sub> | TypeScript | 822 | 211,935 | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)<br><sub>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</sub> | C++ | 151 | 12,988 | `ai` `computer-vision` `deep-learning` `deploy-ai` |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)<br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qo…</sub> | HTML | 725 | 74,638 | `agent-skills` `claude-code` `codex` `data-visualization` |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and th…</sub> | Python | 675 | 76,546 | `agent-skills` `artificial-intelligence` `automation` `bot` |
-| 11 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows …</sub> | TypeScript | 311 | 13,700 | – |
-| 12 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)<br><sub>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard …</sub> | Shell | 530 | 8,154 | `accessibility` `ai-agents` `android` `app-review-guidelines` |
-| 13 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)<br><sub>The open-source agent for CI/CD reliability.</sub> | Python | 328 | 16,229 | `alerting` `ci-cd` `cli` `datadog` |
-| 16 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)<br><sub>AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero…</sub> | Python | 718 | 17,805 | `ai-agent` `ai-video-editor` `claude-code` `content-repurposing` |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)<br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slas…</sub> | Python | 1,367 | 27,770 | `ai-security` `anthropic` `application-security` `bug-bounty` |
+| 2 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | Shell | 819 | 329,390 | `ai` `brainstorming` `coding` `obra` |
+| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)<br><sub>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/</sub> | Python | 561 | 67,789 | – |
+| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind)<br><sub>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</sub> | Python | 395 | 72,704 | `artificial-intelligence` `large-language-model` |
+| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)<br><sub>Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data …</sub> | TypeScript | 717 | 212,557 | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
+| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)<br><sub>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</sub> | C++ | 113 | 13,078 | `ai` `computer-vision` `deep-learning` `deploy-ai` |
+| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)<br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qo…</sub> | HTML | 495 | 75,152 | `agent-skills` `claude-code` `codex` `data-visualization` |
+| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and th…</sub> | Python | 513 | 77,061 | `agent-skills` `artificial-intelligence` `automation` `bot` |
+| 11 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows …</sub> | TypeScript | 293 | 14,024 | – |
+| 12 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)<br><sub>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard …</sub> | Shell | 908 | 8,871 | `accessibility` `ai-agents` `android` `app-review-guidelines` |
+| 13 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)<br><sub>The open-source agent for CI/CD reliability.</sub> | Python | 272 | 16,525 | `alerting` `ci-cd` `cli` `datadog` |
+| 16 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)<br><sub>AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero…</sub> | Python | 513 | 18,351 | `ai-agent` `ai-video-editor` `claude-code` `content-repurposing` |
 
 ### 📊 This week so far · 2026-W48
 
 #### Summary
 
-- **12** distinct AI repos trended over 6 day(s) (last week: 28)
+- **12** distinct AI repos trended over 7 day(s) (last week: 28)
 - AI share of all trending slots: **75%** (-1 pts vs last week)
 - Dominant language: **Python** (50% of AI repos)
 - Rising topics: `nlp` (+1)
@@ -58,32 +58,32 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | `nlp` | 2 |
 | `agent-skills` | 2 |
 | `tiktok` | 2 |
-| `bug-bounty` | 1 |
 | `anthropic` | 1 |
-| `bugbounty` | 1 |
 | `offensive-security` | 1 |
-| `security-tools` | 1 |
+| `pentesting` | 1 |
+| `claude` | 1 |
+| `application-security` | 1 |
+| `bugbounty` | 1 |
 | `bugcrowd` | 1 |
-| `ethical-hacking` | 1 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 6 | 10,232 | 26,586 |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 6 | 5,899 | 211,935 |
-| [obra/superpowers](https://github.com/obra/superpowers) | Shell | 6 | 5,476 | 328,629 |
-| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 6 | 5,366 | 67,194 |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | 6 | 4,974 | 17,805 |
-| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 6 | 4,935 | 74,638 |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 6 | 4,445 | 76,546 |
-| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Shell | 6 | 4,435 | 8,154 |
-| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 6 | 4,115 | 72,379 |
-| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | TypeScript | 6 | 2,273 | 13,700 |
+| [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Python | 7 | 11,599 | 27,770 |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | TypeScript | 7 | 6,616 | 212,557 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Shell | 7 | 6,295 | 329,390 |
+| [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | Python | 7 | 5,927 | 67,789 |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Python | 7 | 5,487 | 18,351 |
+| [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | HTML | 7 | 5,430 | 75,152 |
+| [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | Shell | 7 | 5,343 | 8,871 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Python | 7 | 4,958 | 77,061 |
+| [jingyaogong/minimind](https://github.com/jingyaogong/minimind) | Python | 7 | 4,510 | 72,704 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | TypeScript | 7 | 2,566 | 14,024 |
 
 ➡️ Last full weekly analysis: [2026-W47](reports/weekly/2026-W47.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 59 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 60 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
