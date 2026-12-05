@@ -7,32 +7,28 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-04
+### 🔥 AI repos trending today · 2026-12-05
 
-12 of 16 trending repositories are AI-related.
+6 of 11 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)<br><sub>A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slas…</sub> | Python | 1,422 | 34,568 | `ai-security` `anthropic` `application-security` `bug-bounty` |
-| 2 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | Shell | 904 | 332,321 | `ai` `brainstorming` `coding` `obra` |
-| 3 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)<br><sub>"CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/</sub> | Python | 585 | 70,612 | – |
-| 4 | [jingyaogong/minimind](https://github.com/jingyaogong/minimind)<br><sub>🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.</sub> | Python | 513 | 75,343 | `artificial-intelligence` `large-language-model` |
-| 6 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)<br><sub>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag…</sub> | TypeScript | 966 | 216,337 | `ai` `ai-agents` `ai-crawler` `ai-scraping` |
-| 8 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino)<br><sub>OpenVINO™ is an open source toolkit for optimizing and deploying AI inference</sub> | C++ | 126 | 13,759 | `ai` `computer-vision` `deep-learning` `deploy-ai` |
-| 9 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)<br><sub>Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qo…</sub> | HTML | 759 | 78,647 | `agent-skills` `claude-code` `codex` `data-visualization` |
-| 10 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)<br><sub>The #1 agentic social search engine. AI agent skill that researches any topic across Reddi…</sub> | Python | 689 | 80,296 | `agent-skills` `artificial-intelligence` `automation` `bot` |
-| 11 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)<br><sub>A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows …</sub> | TypeScript | 490 | 16,181 | – |
-| 12 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance)<br><sub>Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard …</sub> | Shell | 402 | 10,995 | `accessibility` `ai-agents` `android` `app-review-guidelines` |
-| 13 | [Tracer-Cloud/opensre](https://github.com/Tracer-Cloud/opensre)<br><sub>The open-source agent for CI/CD reliability.</sub> | Python | 365 | 18,055 | `alerting` `ci-cd` `cli` `datadog` |
-| 16 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)<br><sub>AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero…</sub> | Python | 694 | 21,650 | `ai-agent` `ai-video-editor` `claude-code` `content-repurposing` |
+| 1 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub> | Shell | 694 | 339,945 | – |
+| 3 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | TypeScript | 231 | 17,614 | `ag-ui` `agent` `agents` `ai` |
+| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | Python | 28 | 7,404 | `agent` `ai` `ai-penetration-testing` `autonomous-exploit-testing` |
+| 8 | [Infisical/infisical](https://github.com/Infisical/infisical)<br><sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI A…</sub> | TypeScript | 66 | 31,561 | `acme` `agents` `ai-agents` `certificate-management` |
+| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)<br><sub>Chrome DevTools for coding agents</sub> | TypeScript | 158 | 60,762 | `browser` `chrome` `chrome-devtools` `debugging` |
+| 11 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)<br><sub>TradingAgents: Towards Agentic Finance Research</sub> | TypeScript | 215 | 125,394 | `agent` `finance` `llm` `multiagent` |
 
 ### 📊 This week so far · 2026-W49
 
 #### Summary
 
-- **12** distinct AI repos trended over 4 day(s) (last week: 12)
-- AI share of all trending slots: **75%** (+0 pts vs last week)
-- Dominant language: **Python** (50% of AI repos)
+- **18** distinct AI repos trended over 5 day(s) (last week: 12)
+- AI share of all trending slots: **72%** (-3 pts vs last week)
+- Dominant language: **Python** (39% of AI repos)
+- Rising topics: `agent` (+3), `agents` (+2), `langchain` (+2), `ai-agents` (+1), `generative-ai` (+1)
+- New this week: `agent`, `langchain`, `agents`
 
 #### Languages
 
@@ -40,11 +36,11 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 6 | 50% | 6 |
-| Shell | 2 | 17% | 2 |
-| TypeScript | 2 | 17% | 2 |
-| C++ | 1 | 8% | 1 |
-| HTML | 1 | 8% | 1 |
+| Python | 7 | 39% | 6 |
+| TypeScript | 6 | 33% | 2 |
+| Shell | 3 | 17% | 2 |
+| C++ | 1 | 6% | 1 |
+| HTML | 1 | 6% | 1 |
 
 #### Topics
 
@@ -53,17 +49,17 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | Topic | Repos this week |
 |---|--:|
 | `claude-code` | 4 |
-| `ai-agents` | 2 |
+| `ai-agents` | 3 |
+| `agent` | 3 |
+| `security-tools` | 2 |
+| `pentesting` | 2 |
 | `nlp` | 2 |
+| `generative-ai` | 2 |
 | `agent-skills` | 2 |
 | `tiktok` | 2 |
-| `bugbounty` | 1 |
-| `red-team` | 1 |
-| `bug-bounty` | 1 |
-| `ai-security` | 1 |
-| `application-security` | 1 |
-| `web-security` | 1 |
-| `security-tools` | 1 |
+| `mcp` | 2 |
+| `mcp-server` | 2 |
+| `langchain` | 2 |
 
 #### Most persistent AI repos
 
@@ -82,7 +78,7 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 ➡️ Last full weekly analysis: [2026-W48](reports/weekly/2026-W48.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 64 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 65 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
