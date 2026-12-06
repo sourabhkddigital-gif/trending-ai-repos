@@ -7,28 +7,33 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-05
+### 🔥 AI repos trending today · 2026-12-06
 
-6 of 11 trending repositories are AI-related.
+11 of 14 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub> | Shell | 694 | 339,945 | – |
-| 3 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | TypeScript | 231 | 17,614 | `ag-ui` `agent` `agents` `ai` |
-| 7 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | Python | 28 | 7,404 | `agent` `ai` `ai-penetration-testing` `autonomous-exploit-testing` |
-| 8 | [Infisical/infisical](https://github.com/Infisical/infisical)<br><sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI A…</sub> | TypeScript | 66 | 31,561 | `acme` `agents` `ai-agents` `certificate-management` |
-| 10 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)<br><sub>Chrome DevTools for coding agents</sub> | TypeScript | 158 | 60,762 | `browser` `chrome` `chrome-devtools` `debugging` |
-| 11 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)<br><sub>TradingAgents: Towards Agentic Finance Research</sub> | TypeScript | 215 | 125,394 | `agent` `finance` `llm` `multiagent` |
+| 1 | [Infisical/infisical](https://github.com/Infisical/infisical)<br><sub>Infisical is the open-source platform for securing secrets, certificates, access, and AI A…</sub> | TypeScript | 499 | 32,226 | `acme` `agents` `ai-agents` `certificate-management` |
+| 2 | [jundot/omlx](https://github.com/jundot/omlx)<br><sub>LLM inference server with continuous batching & SSD caching for Apple Silicon — managed fr…</sub> | Python | 81 | 24,582 | `apple-silicon` `inference-server` `llm` `macos` |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth)<br><sub>Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V…</sub> | Python | 181 | 81,392 | `agent` `ai` `chatgpt` `deepseek` |
+| 4 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub> | Shell | 1,125 | 340,817 | – |
+| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata)<br><sub>Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strat…</sub> | C++ | 804 | 52,478 | – |
+| 7 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp)<br><sub>LLM inference in C/C++</sub> | C++ | 173 | 137,796 | `ggml` |
+| 9 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | TypeScript | 964 | 18,633 | `ag-ui` `agent` `agents` `ai` |
+| 10 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)<br><sub>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for …</sub> | Python | 397 | 77,589 | – |
+| 11 | [figma/mcp-server-guide](https://github.com/figma/mcp-server-guide)<br><sub>A guide on how to use the Figma MCP server</sub> | Python | 14 | 2,467 | – |
+| 12 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)<br><sub>Chrome DevTools for coding agents</sub> | TypeScript | 345 | 61,141 | `browser` `chrome` `chrome-devtools` `debugging` |
+| 13 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)<br><sub>A collection of DESIGN.md files analysis by popular brand design systems. Drop one into yo…</sub> | – | 1,600 | 135,303 | `awesome-list` `design-md` `design-system` `design-tokens` |
 
 ### 📊 This week so far · 2026-W49
 
 #### Summary
 
-- **18** distinct AI repos trended over 5 day(s) (last week: 12)
-- AI share of all trending slots: **72%** (-3 pts vs last week)
-- Dominant language: **Python** (39% of AI repos)
-- Rising topics: `agent` (+3), `agents` (+2), `langchain` (+2), `ai-agents` (+1), `generative-ai` (+1)
-- New this week: `agent`, `langchain`, `agents`
+- **25** distinct AI repos trended over 6 day(s) (last week: 12)
+- AI share of all trending slots: **73%** (-2 pts vs last week)
+- Dominant language: **Python** (44% of AI repos)
+- Rising topics: `agent` (+4), `agents` (+2), `langchain` (+2), `ai-agents` (+1), `generative-ai` (+1)
+- New this week: `agent`, `agents`, `langchain`
 
 #### Languages
 
@@ -36,11 +41,12 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 7 | 39% | 6 |
-| TypeScript | 6 | 33% | 2 |
-| Shell | 3 | 17% | 2 |
-| C++ | 1 | 6% | 1 |
-| HTML | 1 | 6% | 1 |
+| Python | 11 | 44% | 6 |
+| TypeScript | 6 | 24% | 2 |
+| Shell | 3 | 12% | 2 |
+| C++ | 3 | 12% | 1 |
+| HTML | 1 | 4% | 1 |
+| Unspecified | 1 | 4% | 0 |
 
 #### Topics
 
@@ -49,17 +55,17 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | Topic | Repos this week |
 |---|--:|
 | `claude-code` | 4 |
+| `agent` | 4 |
 | `ai-agents` | 3 |
-| `agent` | 3 |
 | `security-tools` | 2 |
 | `pentesting` | 2 |
 | `nlp` | 2 |
 | `generative-ai` | 2 |
+| `stable-diffusion` | 2 |
 | `agent-skills` | 2 |
 | `tiktok` | 2 |
-| `mcp` | 2 |
 | `mcp-server` | 2 |
-| `langchain` | 2 |
+| `mcp` | 2 |
 
 #### Most persistent AI repos
 
@@ -78,7 +84,7 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 ➡️ Last full weekly analysis: [2026-W48](reports/weekly/2026-W48.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 65 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 66 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
