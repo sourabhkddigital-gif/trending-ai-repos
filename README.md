@@ -7,31 +7,33 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-10
+### 🔥 AI repos trending today · 2026-12-11
 
-9 of 12 trending repositories are AI-related.
+11 of 15 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知…</sub> | Python | 845 | 21,425 | `agent` `coze` `deepseek` `dify` |
-| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)<br><sub>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run…</sub> | Rust | 1,750 | 15,997 | – |
-| 3 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 438 | 35,747 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
-| 4 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)<br><sub>Salesforce's curated collection of agent skills for building applications. Optimized for A…</sub> | Python | 4 | 1,294 | – |
-| 5 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 376 | 270,037 | `ai` `ai-agent` `ai-agents` `anthropic` |
-| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br><sub>Hindsight: Agent Memory That Learns</sub> | Python | 2,236 | 69,447 | `agentic-ai` `agents` `ai-memory` `memory` |
-| 7 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)<br><sub>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles…</sub> | CSS | 1,193 | 10,759 | `awesome` `jobleap` |
-| 9 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo…</sub> | TypeScript | 357 | 92,122 | `agent` `ai` `dashboard` `gemini-cli-extension` |
-| 12 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)<br><sub>The all-in-one local AI studio for your desktop: chat, image and video generation and a co…</sub> | TypeScript | 1,094 | 7,031 | `agent` `ai-chat` `ai-studio` `all-in-one` |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 469 | 36,444 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-…</sub> | JavaScript | 453 | 84,841 | – |
+| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Dis…</sub> | Python | 1,555 | 22,869 | `agent` `coze` `deepseek` `dify` |
+| 4 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo…</sub> | TypeScript | 673 | 92,811 | `agent` `ai` `dashboard` `gemini-cli-extension` |
+| 5 | [KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)<br><sub>数字生命卡兹克开源的 AI Skills 合集 \| agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-an…</sub> | Python | 175 | 23,403 | `agent-skills` `ai-agents` `claude` `claude-code` |
+| 6 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight)<br><sub>Hindsight: Agent Memory That Learns</sub> | Python | 1,288 | 70,668 | `agentic-ai` `agents` `ai-memory` `memory` |
+| 7 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)<br><sub>Salesforce's curated collection of agent skills for building applications. Optimized for A…</sub> | Python | 213 | 1,475 | – |
+| 9 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)<br><sub>Private AI agents for highly regulated teams, and for anyone who wants AI on their own com…</sub> | Python | 24 | 9,992 | `agents` `ai` `ai-agent-framework` `ai-agent-sdk` |
+| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br><sub>Makes your AI agent think like the laziest senior dev in the room. The best code is the co…</sub> | JavaScript | 645 | 209,140 | `agent-skills` `ai-agents` `claude` `claude-code` |
+| 11 | [weave-os/router](https://github.com/weave-os/router)<br><sub>Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut cos…</sub> | Go | 93 | 5,948 | `agentic-coding` `ai-gateway` `anthropic` `claude-code` |
+| 13 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook)<br><sub>ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles…</sub> | CSS | 1,312 | 12,011 | `awesome` `jobleap` |
 
 ### 📊 This week so far · 2026-W50
 
 #### Summary
 
-- **23** distinct AI repos trended over 4 day(s) (last week: 25)
-- AI share of all trending slots: **68%** (-5 pts vs last week)
+- **28** distinct AI repos trended over 5 day(s) (last week: 25)
+- AI share of all trending slots: **69%** (-4 pts vs last week)
 - Dominant language: **Python** (43% of AI repos)
-- Rising topics: `codex` (+4), `mcp` (+4), `ai-agents` (+3), `claude` (+3), `agent` (+2)
-- New this week: `developer-tools`, `opencode`, `plugins`, `agentic-ai`
+- Rising topics: `ai-agents` (+6), `codex` (+6), `claude` (+5), `claude-code` (+5), `developer-tools` (+4)
+- New this week: `developer-tools`, `opencode`, `agentic-ai`, `plugins`, `multi-agent`, `openclaw`
 
 #### Languages
 
@@ -39,12 +41,13 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 10 | 43% | 11 |
-| TypeScript | 6 | 26% | 6 |
-| JavaScript | 3 | 13% | 0 |
-| C++ | 2 | 9% | 3 |
+| Python | 12 | 43% | 11 |
+| TypeScript | 6 | 21% | 6 |
+| JavaScript | 5 | 18% | 0 |
+| C++ | 2 | 7% | 3 |
 | Rust | 1 | 4% | 0 |
 | CSS | 1 | 4% | 0 |
+| Go | 1 | 4% | 0 |
 
 #### Topics
 
@@ -52,37 +55,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
+| `ai-agents` | 9 |
+| `claude-code` | 9 |
+| `codex` | 7 |
 | `agent` | 6 |
-| `ai-agents` | 6 |
 | `mcp` | 6 |
-| `claude-code` | 6 |
-| `codex` | 5 |
-| `agents` | 4 |
+| `claude` | 6 |
+| `agents` | 5 |
+| `developer-tools` | 4 |
 | `mcp-server` | 4 |
-| `claude` | 4 |
 | `openai` | 3 |
+| `self-hosted` | 3 |
 | `ai-agent` | 3 |
-| `langchain` | 2 |
-| `deepseek` | 2 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 4 | 5,777 | 15,997 |
+| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 3 | 5,087 | 70,668 |
+| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 3 | 2,722 | 12,011 |
+| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 3 | 2,682 | 22,869 |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 3 | 1,409 | 62,708 |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 3 | 1,388 | 9,588 |
 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 3 | 1,291 | 82,730 |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 2 | 3,799 | 69,447 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 3 | 1,024 | 36,444 |
 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 2 | 2,996 | 9,625 |
 | [thesysdev/openui](https://github.com/thesysdev/openui) | TypeScript | 2 | 2,488 | 21,194 |
-| [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | TypeScript | 2 | 1,557 | 7,031 |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 2 | 1,410 | 10,759 |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 2 | 1,127 | 21,425 |
 
 ➡️ Last full weekly analysis: [2026-W49](reports/weekly/2026-W49.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 70 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 71 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
