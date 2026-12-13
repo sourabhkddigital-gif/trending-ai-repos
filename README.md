@@ -7,31 +7,31 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-12
+### 🔥 AI repos trending today · 2026-12-13
 
 9 of 12 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 1,273 | 37,602 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
-| 3 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot)<br><sub>AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Dis…</sub> | Python | 926 | 23,717 | `agent` `coze` `deepseek` `dify` |
-| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)<br><sub>ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-bac…</sub> | Go | 1,068 | 38,809 | `ai` `ai-agents` `artex` `autonomous-agents` |
-| 6 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-…</sub> | JavaScript | 1,418 | 86,034 | – |
-| 7 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo…</sub> | TypeScript | 608 | 93,347 | `agent` `ai` `dashboard` `gemini-cli-extension` |
-| 8 | [CopilotKit/OpenBot](https://github.com/CopilotKit/OpenBot)<br><sub>The open, self-hostable alternative to closed AI bots. Production-ready, fully customizabl…</sub> | TypeScript | 223 | 15,398 | `ag-ui` `agent-governance` `ai-agents` `browser-automation` |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 336 | 270,959 | `ai` `ai-agent` `ai-agents` `anthropic` |
-| 10 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br><sub>Makes your AI agent think like the laziest senior dev in the room. The best code is the co…</sub> | JavaScript | 1,110 | 210,223 | `agent-skills` `ai-agents` `claude` `claude-code` |
-| 11 | [weave-os/router](https://github.com/weave-os/router)<br><sub>Model router for agentic systems. Routes every prompt to the right model in &lt;50ms. Cut cos…</sub> | Go | 293 | 6,205 | `agentic-coding` `ai-gateway` `anthropic` `claude-code` |
+| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 1,067 | 38,622 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
+| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br><sub>Makes your AI agent think like the laziest senior dev in the room. The best code is the co…</sub> | JavaScript | 1,323 | 211,472 | `agent-skills` `ai-agents` `claude` `claude-code` |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-…</sub> | JavaScript | 835 | 86,763 | – |
+| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo…</sub> | TypeScript | 606 | 93,920 | `agent` `ai` `dashboard` `gemini-cli-extension` |
+| 6 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)<br><sub>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, id…</sub> | TypeScript | 78 | 53,204 | `ai-penetration-testing` `ai-security` `api-security` `appsec` |
+| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br><sub>Hundreds of models & providers. One command to find what runs on your hardware.</sub> | Rust | 193 | 40,057 | `gguf` `llm` `localai` `mlx` |
+| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 579 | 271,474 | `ai` `ai-agent` `ai-agents` `anthropic` |
+| 10 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)<br><sub>Private AI agents for highly regulated teams, and for anyone who wants AI on their own com…</sub> | Python | 27 | 10,194 | `agents` `ai` `ai-agent-framework` `ai-agent-sdk` |
+| 12 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)<br><sub>Open-source, self-hosted customer support desk in a single binary. A lightweight alternati…</sub> | Go | 247 | 3,949 | `ai-agent` `chat-widget` `customer-service` `customer-success` |
 
 ### 📊 This week so far · 2026-W50
 
 #### Summary
 
-- **30** distinct AI repos trended over 6 day(s) (last week: 25)
+- **33** distinct AI repos trended over 7 day(s) (last week: 25)
 - AI share of all trending slots: **70%** (-3 pts vs last week)
-- Dominant language: **Python** (40% of AI repos)
+- Dominant language: **Python** (36% of AI repos)
 - Rising topics: `ai-agents` (+8), `codex` (+6), `mcp` (+6), `claude` (+5), `claude-code` (+5)
-- New this week: `developer-tools`, `browser-automation`, `opencode`, `plugins`, `autonomous-agents`, `agentic-ai`
+- New this week: `developer-tools`, `browser-automation`, `opencode`, `agentic-ai`, `plugins`, `multi-agent`
 
 #### Languages
 
@@ -39,12 +39,12 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 12 | 40% | 11 |
-| TypeScript | 7 | 23% | 6 |
-| JavaScript | 5 | 17% | 0 |
-| C++ | 2 | 7% | 3 |
-| Go | 2 | 7% | 0 |
-| Rust | 1 | 3% | 0 |
+| Python | 12 | 36% | 11 |
+| TypeScript | 8 | 24% | 6 |
+| JavaScript | 5 | 15% | 0 |
+| Go | 3 | 9% | 0 |
+| C++ | 2 | 6% | 3 |
+| Rust | 2 | 6% | 0 |
 | CSS | 1 | 3% | 0 |
 
 #### Topics
@@ -60,30 +60,30 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | `agent` | 6 |
 | `claude` | 6 |
 | `agents` | 5 |
+| `self-hosted` | 4 |
 | `developer-tools` | 4 |
+| `ai-agent` | 4 |
 | `mcp-server` | 4 |
-| `self-hosted` | 3 |
-| `openai` | 3 |
-| `ai-agent` | 3 |
+| `security` | 3 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 5 | 3,364 | 38,622 |
 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 4 | 5,777 | 15,997 |
 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 4 | 3,608 | 23,717 |
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 4 | 2,297 | 37,602 |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | 4 | 2,244 | 93,920 |
 | [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 3 | 5,087 | 70,668 |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | 3 | 3,078 | 211,472 |
 | [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 3 | 2,722 | 12,011 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | 3 | 1,638 | 93,347 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | 3 | 2,706 | 86,763 |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 3 | 1,409 | 62,708 |
 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 3 | 1,388 | 9,588 |
-| [unslothai/unsloth](https://github.com/unslothai/unsloth) | Python | 3 | 1,291 | 82,730 |
-| [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Python | 2 | 2,996 | 9,625 |
 
 ➡️ Last full weekly analysis: [2026-W49](reports/weekly/2026-W49.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 72 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 73 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
