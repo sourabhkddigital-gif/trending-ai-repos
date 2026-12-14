@@ -7,83 +7,77 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-13
+### 🔥 AI repos trending today · 2026-12-14
 
-9 of 12 trending repositories are AI-related.
+8 of 13 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 1,067 | 38,622 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
-| 2 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)<br><sub>Makes your AI agent think like the laziest senior dev in the room. The best code is the co…</sub> | JavaScript | 1,323 | 211,472 | `agent-skills` `ai-agents` `claude` `claude-code` |
-| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)<br><sub>A coding-agent skill for multi-phase security audits with independently verified, machine-…</sub> | JavaScript | 835 | 86,763 | – |
-| 5 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor)<br><sub>Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo…</sub> | TypeScript | 606 | 93,920 | `agent` `ai` `dashboard` `gemini-cli-extension` |
-| 6 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)<br><sub>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, id…</sub> | TypeScript | 78 | 53,204 | `ai-penetration-testing` `ai-security` `api-security` `appsec` |
-| 7 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br><sub>Hundreds of models & providers. One command to find what runs on your hardware.</sub> | Rust | 193 | 40,057 | `gguf` `llm` `localai` `mlx` |
-| 8 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 579 | 271,474 | `ai` `ai-agent` `ai-agents` `anthropic` |
-| 10 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI)<br><sub>Private AI agents for highly regulated teams, and for anyone who wants AI on their own com…</sub> | Python | 27 | 10,194 | `agents` `ai` `ai-agent-framework` `ai-agent-sdk` |
-| 12 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)<br><sub>Open-source, self-hosted customer support desk in a single binary. A lightweight alternati…</sub> | Go | 247 | 3,949 | `ai-agent` `chat-widget` `customer-service` `customer-success` |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br><sub>Open-source AI video editor: edit your own footage, or create and remake any video with Cl…</sub> | TypeScript | 2,731 | 103,527 | `agent-skills` `ai` `ai-agents` `ai-video` |
+| 2 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 1,524 | 40,090 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
+| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)<br><sub>Open-source, self-hosted customer support desk in a single binary. A lightweight alternati…</sub> | Go | 773 | 4,783 | `ai-agent` `chat-widget` `customer-service` `customer-success` |
+| 6 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)<br><sub>Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for …</sub> | Python | 500 | 79,829 | – |
+| 8 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit)<br><sub>Hundreds of models & providers. One command to find what runs on your hardware.</sub> | Rust | 553 | 40,641 | `gguf` `llm` `localai` `mlx` |
+| 9 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon)<br><sub>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, id…</sub> | TypeScript | 672 | 53,915 | `ai-penetration-testing` `ai-security` `api-security` `appsec` |
+| 10 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 676 | 272,127 | `ai` `ai-agent` `ai-agents` `anthropic` |
+| 12 | [openai/openai-cookbook](https://github.com/openai/openai-cookbook)<br><sub>Examples and guides for using the OpenAI API</sub> | Jupyter Notebook | 70 | 78,019 | `chatgpt` `gpt-4` `openai` `openai-api` |
 
-### 📊 This week so far · 2026-W50
+### 📊 This week so far · 2026-W51
 
 #### Summary
 
-- **33** distinct AI repos trended over 7 day(s) (last week: 25)
-- AI share of all trending slots: **70%** (-3 pts vs last week)
-- Dominant language: **Python** (36% of AI repos)
-- Rising topics: `ai-agents` (+8), `codex` (+6), `mcp` (+6), `claude` (+5), `claude-code` (+5)
-- New this week: `developer-tools`, `browser-automation`, `opencode`, `agentic-ai`, `plugins`, `multi-agent`
+- **8** distinct AI repos trended over 1 day(s) (last week: 33)
+- AI share of all trending slots: **62%** (-9 pts vs last week)
+- No single dominant language: Python, TypeScript tied at 2 repo(s) each
 
 #### Languages
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="charts/2026-W50-languages-dark.png"><img alt="Languages of trending AI repos" src="charts/2026-W50-languages.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="charts/2026-W51-languages-dark.png"><img alt="Languages of trending AI repos" src="charts/2026-W51-languages.png"></picture>
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 12 | 36% | 11 |
-| TypeScript | 8 | 24% | 6 |
-| JavaScript | 5 | 15% | 0 |
-| Go | 3 | 9% | 0 |
-| C++ | 2 | 6% | 3 |
-| Rust | 2 | 6% | 0 |
-| CSS | 1 | 3% | 0 |
+| TypeScript | 2 | 25% | 8 |
+| Python | 2 | 25% | 12 |
+| JavaScript | 1 | 12% | 5 |
+| Go | 1 | 12% | 3 |
+| Rust | 1 | 12% | 2 |
+| Jupyter Notebook | 1 | 12% | 0 |
 
 #### Topics
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="charts/2026-W50-topics-dark.png"><img alt="Topic movers" src="charts/2026-W50-topics.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="charts/2026-W51-topics-dark.png"><img alt="Topic movers" src="charts/2026-W51-topics.png"></picture>
 
 | Topic | Repos this week |
 |---|--:|
-| `ai-agents` | 11 |
-| `claude-code` | 9 |
-| `mcp` | 8 |
-| `codex` | 7 |
-| `agent` | 6 |
-| `claude` | 6 |
-| `agents` | 5 |
-| `self-hosted` | 4 |
-| `developer-tools` | 4 |
-| `ai-agent` | 4 |
-| `mcp-server` | 4 |
-| `security` | 3 |
+| `claude-code` | 3 |
+| `ai-agents` | 2 |
+| `mcp` | 2 |
+| `claude` | 2 |
+| `codex` | 2 |
+| `ai-agent` | 2 |
+| `openai` | 2 |
+| `chatgpt` | 2 |
+| `remotion-alternative` | 1 |
+| `animation` | 1 |
+| `video-editing` | 1 |
+| `html` | 1 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 5 | 3,364 | 38,622 |
-| [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Rust | 4 | 5,777 | 15,997 |
-| [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Python | 4 | 3,608 | 23,717 |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | TypeScript | 4 | 2,244 | 93,920 |
-| [hindsightai/hindsight](https://github.com/hindsightai/hindsight) | Python | 3 | 5,087 | 70,668 |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | JavaScript | 3 | 3,078 | 211,472 |
-| [XiaomingX/ai-money-maker-handbook](https://github.com/XiaomingX/ai-money-maker-handbook) | CSS | 3 | 2,722 | 12,011 |
-| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | JavaScript | 3 | 2,706 | 86,763 |
-| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | TypeScript | 3 | 1,409 | 62,708 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 3 | 1,388 | 9,588 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 1 | 2,731 | 103,527 |
+| [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 1 | 1,524 | 40,090 |
+| [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | 1 | 773 | 4,783 |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 1 | 676 | 272,127 |
+| [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 1 | 672 | 53,915 |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | 1 | 553 | 40,641 |
+| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | 1 | 500 | 79,829 |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | Jupyter Notebook | 1 | 70 | 78,019 |
 
-➡️ Last full weekly analysis: [2026-W49](reports/weekly/2026-W49.md) · [all reports](reports/weekly)
+➡️ Last full weekly analysis: [2026-W50](reports/weekly/2026-W50.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 73 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 74 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
