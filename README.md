@@ -52,15 +52,15 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | `claude-code` | 3 |
 | `ai-agents` | 2 |
 | `mcp` | 2 |
-| `codex` | 2 |
-| `claude` | 2 |
 | `skills` | 2 |
+| `claude` | 2 |
+| `codex` | 2 |
 | `ai-agent` | 2 |
+| `pentesting` | 2 |
 | `ai-penetration-testing` | 2 |
 | `cybersecurity` | 2 |
-| `pentesting` | 2 |
-| `openai` | 2 |
 | `chatgpt` | 2 |
+| `openai` | 2 |
 
 #### Most persistent AI repos
 
