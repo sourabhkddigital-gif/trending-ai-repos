@@ -7,27 +7,28 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-16
+### 🔥 AI repos trending today · 2026-12-17
 
-7 of 11 trending repositories are AI-related.
+8 of 12 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | Python | 1,689 | 15,756 | `agent` `ai` `ai-penetration-testing` `autonomous-exploit-testing` |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br><sub>Open-source AI video editor: edit your own footage, or create and remake any video with Cl…</sub> | TypeScript | 3,188 | 106,514 | `agent-skills` `ai` `ai-agents` `ai-video` |
-| 3 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)<br><sub>The agent that grows with you</sub> | Python | 671 | 272,945 | `ai` `ai-agent` `ai-agents` `anthropic` |
-| 6 | [obra/superpowers](https://github.com/obra/superpowers)<br><sub>An agentic skills framework & software development methodology that works.</sub> | Shell | 589 | 338,441 | `ai` `brainstorming` `coding` `obra` |
-| 7 | [mksglu/context-mode](https://github.com/mksglu/context-mode)<br><sub>Free, local plugin that keeps tool output out of your coding agent's context window. Sandb…</sub> | JavaScript | 970 | 41,092 | `antigravity` `claude` `claude-code` `claude-code-hooks` |
-| 9 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub> | Shell | 904 | 348,157 | – |
-| 11 | [openai/plugins](https://github.com/openai/plugins)<br><sub>OpenAI Plugins</sub> | JavaScript | 232 | 9,115 | – |
+| 1 | [openai/plugins](https://github.com/openai/plugins)<br><sub>OpenAI Plugins</sub> | JavaScript | 620 | 10,524 | – |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)<br><sub>Open-source AI video editor: edit your own footage, or create and remake any video with Cl…</sub> | TypeScript | 2,118 | 109,167 | `agent-skills` `ai` `ai-agents` `ai-video` |
+| 4 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)<br><sub>from vibe coding to agentic engineering - practice makes claude perfect</sub> | HTML | 753 | 71,722 | `agentic-ai` `agentic-coding` `agentic-engineering` `agentic-workflow` |
+| 5 | [mattpocock/skills](https://github.com/mattpocock/skills)<br><sub>Skills for Real Engineers. Straight from my .agents directory.</sub> | Shell | 1,313 | 350,061 | – |
+| 6 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)<br><sub>Autonomous Hacking Agent for Red Team</sub> | Python | 2,614 | 18,383 | `agent` `ai` `ai-penetration-testing` `autonomous-exploit-testing` |
+| 7 | [Zaneris/passenger](https://github.com/Zaneris/passenger)<br><sub>An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a R…</sub> | C# | 523 | 1,999 | `avalonia` `csharp` `debugger` `dotnet` |
+| 9 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)<br><sub></sub> | Python | 173 | 11,064 | – |
+| 10 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)<br><sub>Community maintained hardware plugin for vLLM on Huawei Ascend</sub> | Python | 6 | 3,423 | `inference` `llm` `llm-serving` `llmops` |
 
 ### 📊 This week so far · 2026-W51
 
 #### Summary
 
-- **12** distinct AI repos trended over 2 day(s) (last week: 33)
-- AI share of all trending slots: **62%** (-8 pts vs last week)
-- Dominant language: **Python** (25% of AI repos)
+- **16** distinct AI repos trended over 3 day(s) (last week: 33)
+- AI share of all trending slots: **64%** (-6 pts vs last week)
+- Dominant language: **Python** (31% of AI repos)
 
 #### Languages
 
@@ -35,13 +36,15 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 3 | 25% | 12 |
-| TypeScript | 2 | 17% | 8 |
-| JavaScript | 2 | 17% | 5 |
-| Shell | 2 | 17% | 0 |
-| Go | 1 | 8% | 3 |
-| Rust | 1 | 8% | 2 |
-| Jupyter Notebook | 1 | 8% | 0 |
+| Python | 5 | 31% | 12 |
+| TypeScript | 2 | 12% | 8 |
+| JavaScript | 2 | 12% | 5 |
+| Shell | 2 | 12% | 0 |
+| Go | 1 | 6% | 3 |
+| Rust | 1 | 6% | 2 |
+| Jupyter Notebook | 1 | 6% | 0 |
+| HTML | 1 | 6% | 0 |
+| C# | 1 | 6% | 0 |
 
 #### Topics
 
@@ -49,37 +52,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
-| `claude-code` | 3 |
-| `ai-agents` | 2 |
-| `mcp` | 2 |
+| `claude-code` | 4 |
+| `ai-agents` | 3 |
+| `mcp` | 3 |
+| `claude` | 3 |
 | `skills` | 2 |
-| `claude` | 2 |
 | `codex` | 2 |
 | `ai-agent` | 2 |
-| `pentesting` | 2 |
 | `ai-penetration-testing` | 2 |
 | `cybersecurity` | 2 |
-| `chatgpt` | 2 |
+| `pentesting` | 2 |
 | `openai` | 2 |
+| `anthropic` | 2 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 2 | 5,919 | 106,514 |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | TypeScript | 3 | 8,037 | 109,167 |
+| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 2 | 4,303 | 18,383 |
 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | JavaScript | 2 | 2,494 | 41,092 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 2 | 2,217 | 350,061 |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Python | 2 | 1,347 | 272,945 |
-| [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Python | 1 | 1,689 | 15,756 |
-| [mattpocock/skills](https://github.com/mattpocock/skills) | Shell | 1 | 904 | 348,157 |
+| [openai/plugins](https://github.com/openai/plugins) | JavaScript | 2 | 852 | 10,524 |
 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Go | 1 | 773 | 4,783 |
+| [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | HTML | 1 | 753 | 71,722 |
 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | TypeScript | 1 | 672 | 53,915 |
 | [obra/superpowers](https://github.com/obra/superpowers) | Shell | 1 | 589 | 338,441 |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | Rust | 1 | 553 | 40,641 |
-| [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Python | 1 | 500 | 79,829 |
 
 ➡️ Last full weekly analysis: [2026-W50](reports/weekly/2026-W50.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 75 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 76 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
