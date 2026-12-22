@@ -7,31 +7,35 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-21
+### 🔥 AI repos trending today · 2026-12-22
 
-10 of 13 trending repositories are AI-related.
+14 of 17 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 2 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)<br><sub>The open framework AI agents use to share knowledge with one another. Pack knowledge into …</sub> | JavaScript | 327 | 1,018 | `agent-skills` `ai-agents` `deterministic-search` `gemini-cli-extension` |
-| 3 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Cinematic launch films and motion design from code, directed by your coding agent.</sub> | TypeScript | 1,369 | 7,613 | `agent-skills` `claude-code` `claude-skills` `launch-video` |
-| 4 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)<br><sub>AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</sub> | TypeScript | 57 | 23,566 | `ag-ui-protocol` `agent-frontend` `agent-ui` `agentic-workflow` |
-| 5 | [1jehuang/jcode](https://github.com/1jehuang/jcode)<br><sub>High performance coding agent harness written in Rust, built for heavy multi-agent dev wor…</sub> | Rust | 180 | 23,233 | `ai` `ai-agent` `ai-coding-agent` `claude` |
-| 6 | [antirez/ds4](https://github.com/antirez/ds4)<br><sub>DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</sub> | C | 202 | 25,151 | – |
-| 7 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)<br><sub>3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core ad…</sub> | Python | 613 | 53,067 | `agent-skills` `agentic-skills` `ai-agent-skills` `ai-agents` |
-| 9 | [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)<br><sub>claude-red is a curated library of offensive security skills designed for the Claude skill…</sub> | Python | 188 | 13,166 | `claude-ai` `claude-pt` `claude-skills` `redteam` |
-| 10 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & n…</sub> | Rust | 533 | 12,046 | `ai-notetaker` `byok` `gpui` `local-first` |
-| 12 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack)<br><sub>The #1 Open Source Pentest Harness</sub> | TypeScript | 511 | 3,359 | `agents` `ai` `cybersecurity` `hacking` |
-| 13 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)<br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice …</sub> | Python | 659 | 132,105 | `ai` `audiobook` `cuda` `dubbing` |
+| 1 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)<br><sub>3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core ad…</sub> | Python | 753 | 53,830 | `agent-skills` `agentic-skills` `ai-agent-skills` `ai-agents` |
+| 2 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)<br><sub>Cinematic launch films and motion design from code, directed by your coding agent.</sub> | TypeScript | 1,926 | 9,593 | `agent-skills` `claude-code` `claude-skills` `launch-video` |
+| 4 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack)<br><sub>The #1 Open Source Pentest Harness</sub> | TypeScript | 1,134 | 4,453 | `agents` `ai` `cybersecurity` `hacking` |
+| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)<br><sub>VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice …</sub> | Python | 1,640 | 133,721 | `ai` `audiobook` `cuda` `dubbing` |
+| 6 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog)<br><sub>Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & n…</sub> | Rust | 793 | 12,834 | `ai-notetaker` `byok` `gpui` `local-first` |
+| 7 | [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)<br><sub>"Vibe-Trading: Your Personal Trading Agent"</sub> | Python | 311 | 41,986 | `ai-agent` `algorithmic-trading` `backtesting` `fintech` |
+| 8 | [NVIDIA/garak](https://github.com/NVIDIA/garak)<br><sub>the LLM vulnerability scanner</sub> | Python | 678 | 12,161 | `ai` `llm-evaluation` `llm-security` `security-scanners` |
+| 9 | [scenario-labs/skills](https://github.com/scenario-labs/skills)<br><sub>Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the …</sub> | Python | 115 | 5,895 | `3d-models` `agent-skills` `ai-agents` `ai-art` |
+| 10 | [affaan-m/ECC](https://github.com/affaan-m/ECC)<br><sub>The agent harness performance optimization system. Skills, instincts, memory, security, an…</sub> | JavaScript | 616 | 326,496 | `ai-agents` `anthropic` `claude` `claude-code` |
+| 11 | [1jehuang/jcode](https://github.com/1jehuang/jcode)<br><sub>High performance coding agent harness written in Rust, built for heavy multi-agent dev wor…</sub> | Rust | 442 | 23,568 | `ai` `ai-agent` `ai-coding-agent` `claude` |
+| 13 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)<br><sub>The open framework AI agents use to share knowledge with one another. Pack knowledge into …</sub> | JavaScript | 471 | 1,300 | `agent-skills` `ai-agents` `deterministic-search` `gemini-cli-extension` |
+| 15 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)<br><sub>A high-performance distributed file system designed to address the challenges of AI traini…</sub> | C++ | 396 | 11,844 | `ai-infra` `distributed-file-system` `erasure-coding` `kvcache` |
+| 16 | [ZhuLinsen/daily_stock_analysis](https://github.com/ZhuLinsen/daily_stock_analysis)<br><sub>LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis …</sub> | Python | 137 | 78,424 | `a-stock` `ai-agent` `aigc` `desktop-app` |
+| 17 | [MengTo/Skills](https://github.com/MengTo/Skills)<br><sub>Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding a…</sub> | HTML | 505 | 12,751 | – |
 
 ### 📊 This week so far · 2026-W52
 
 #### Summary
 
-- **10** distinct AI repos trended over 1 day(s) (last week: 26)
-- AI share of all trending slots: **77%** (+9 pts vs last week)
-- No single dominant language: Python, TypeScript tied at 3 repo(s) each
-- Rising topics: `claude-skills` (+1), `local-first` (+1), `rust` (+1)
+- **17** distinct AI repos trended over 2 day(s) (last week: 26)
+- AI share of all trending slots: **80%** (+12 pts vs last week)
+- Dominant language: **Python** (41% of AI repos)
+- Rising topics: `claude-skills` (+2), `developer-tools` (+1), `local-first` (+1), `model-context-protocol` (+1), `quantitative-finance` (+1)
 
 #### Languages
 
@@ -39,11 +43,13 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| TypeScript | 3 | 30% | 3 |
-| Python | 3 | 30% | 10 |
-| Rust | 2 | 20% | 2 |
-| JavaScript | 1 | 10% | 3 |
-| C | 1 | 10% | 1 |
+| Python | 7 | 41% | 10 |
+| TypeScript | 3 | 18% | 3 |
+| JavaScript | 2 | 12% | 3 |
+| Rust | 2 | 12% | 2 |
+| C | 1 | 6% | 1 |
+| C++ | 1 | 6% | 0 |
+| HTML | 1 | 6% | 1 |
 
 #### Topics
 
@@ -51,37 +57,37 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Topic | Repos this week |
 |---|--:|
-| `mcp` | 4 |
-| `agent-skills` | 3 |
-| `ai-agents` | 3 |
-| `claude-skills` | 2 |
-| `claude-code` | 2 |
+| `mcp` | 8 |
+| `ai-agents` | 5 |
+| `agent-skills` | 4 |
+| `claude-code` | 4 |
+| `claude-skills` | 3 |
+| `ai-agent` | 3 |
+| `model-context-protocol` | 2 |
 | `rust` | 2 |
+| `claude` | 2 |
+| `developer-tools` | 2 |
 | `local-first` | 2 |
-| `verifiable-ai` | 1 |
-| `knowledge-bases` | 1 |
-| `provenance` | 1 |
-| `retrieval-engineering` | 1 |
-| `multi-agent-systems` | 1 |
+| `quantitative-finance` | 2 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 1 | 1,369 | 7,613 |
-| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 1 | 659 | 132,105 |
-| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 1 | 613 | 53,067 |
-| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 1 | 533 | 12,046 |
-| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 1 | 511 | 3,359 |
-| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 1 | 327 | 1,018 |
-| [antirez/ds4](https://github.com/antirez/ds4) | C | 1 | 202 | 25,151 |
-| [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) | Python | 1 | 188 | 13,166 |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | 1 | 180 | 23,233 |
-| [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | TypeScript | 1 | 57 | 23,566 |
+| [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 2 | 3,295 | 9,593 |
+| [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Python | 2 | 2,299 | 133,721 |
+| [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 2 | 1,645 | 4,453 |
+| [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 2 | 1,366 | 53,830 |
+| [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 2 | 1,326 | 12,834 |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | JavaScript | 2 | 798 | 1,300 |
+| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | 2 | 622 | 23,568 |
+| [NVIDIA/garak](https://github.com/NVIDIA/garak) | Python | 1 | 678 | 12,161 |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | JavaScript | 1 | 616 | 326,496 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | HTML | 1 | 505 | 12,751 |
 
 ➡️ Last full weekly analysis: [2026-W51](reports/weekly/2026-W51.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 80 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 81 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
