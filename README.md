@@ -7,34 +7,35 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 ## Live view
 
 <!-- TRACKER_START -->
-### 🔥 AI repos trending today · 2026-12-26
+### 🔥 AI repos trending today · 2026-12-27
 
-12 of 14 trending repositories are AI-related.
+13 of 15 trending repositories are AI-related.
 
 | # | Repo | Language | ⭐ today | ⭐ total | Topics |
 |--:|---|---|--:|--:|---|
-| 1 | [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)<br><sub>dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</sub> | Dart | 2,375 | 78,607 | `ai-agent` `android` `android-app` `coding-agent` |
-| 2 | [google-gemini/demolab](https://github.com/google-gemini/demolab)<br><sub>Skills, prompts, and scripts used to build and reproduce Gemini model demos</sub> | JavaScript | 870 | 10,386 | – |
-| 3 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review…</sub> | Go | 469 | 61,408 | `agent` `agent-skills` `code-review` `code-review-assistant` |
-| 4 | [mlflow/mlflow](https://github.com/mlflow/mlflow)<br><sub>The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables te…</sub> | Python | 69 | 30,425 | `agentops` `agents` `ai` `ai-governance` |
-| 5 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br><sub>An AI skill that provides design intelligence for building professional UI/UX across multi…</sub> | Python | 1,962 | 172,132 | `ai-skills` `antigravity` `claude` `claude-code` |
-| 6 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)<br><sub>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curso…</sub> | Python | 1,504 | 11,953 | – |
-| 8 | [ccch1mneyyy/dsh-TUI](https://github.com/ccch1mneyyy/dsh-TUI)<br><sub>DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel w…</sub> | TypeScript | 83 | 9,758 | `claude-code` `coding-agent` `deepseek` `deepseek-harness` |
-| 9 | [pydantic/monty](https://github.com/pydantic/monty)<br><sub>A secure Python sandbox, written in Rust, for code written by AI.</sub> | Rust | 294 | 10,332 | `python` `rust` `sandbox` `sandboxing` |
-| 11 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | TypeScript | 354 | 26,284 | `ag-ui` `agent` `agents` `ai` |
-| 12 | [BerriAI/litellm](https://github.com/BerriAI/litellm)<br><sub>The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (o…</sub> | Python | 271 | 66,123 | `ai-gateway` `anthropic` `azure-openai` `bedrock` |
-| 13 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole …</sub> | Python | 142 | 7,597 | `agent-skills` `antigravity` `claude-code` `codex` |
-| 14 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code)<br><sub>The best way to control Claude Code, Codex and more from any computer or phone</sub> | TypeScript | 1,281 | 112,646 | `agent-orchestration` `agents` `ai` `chatgpt` |
+| 1 | [Thysrael/Horizon](https://github.com/Thysrael/Horizon)<br><sub>📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. \| 用 AI 构…</sub> | Python | 1,276 | 20,091 | `aggregator` `feishu-bot` `llm` `mcp` |
+| 2 | [0x0funky/agent-sprite-forge](https://github.com/0x0funky/agent-sprite-forge)<br><sub>Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole …</sub> | Python | 512 | 8,329 | `agent-skills` `antigravity` `claude-code` `codex` |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)<br><sub>An AI skill that provides design intelligence for building professional UI/UX across multi…</sub> | Python | 1,299 | 173,387 | `ai-skills` `antigravity` `claude` `claude-code` |
+| 5 | [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)<br><sub>Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Curso…</sub> | Python | 1,380 | 13,362 | – |
+| 6 | [anthropics/claude-code-action](https://github.com/anthropics/claude-code-action)<br><sub></sub> | TypeScript | 253 | 11,118 | – |
+| 7 | [thesysdev/openui](https://github.com/thesysdev/openui)<br><sub>The Open Standard for Generative UI</sub> | TypeScript | 938 | 27,059 | `ag-ui` `agent` `agents` `ai` |
+| 8 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review)<br><sub>Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review…</sub> | Go | 433 | 62,033 | `agent` `agent-skills` `code-review` `code-review-assistant` |
+| 9 | [google-gemini/demolab](https://github.com/google-gemini/demolab)<br><sub>Skills, prompts, and scripts used to build and reproduce Gemini model demos</sub> | JavaScript | 740 | 10,940 | – |
+| 10 | [future-agi/future-agi](https://github.com/future-agi/future-agi)<br><sub>Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent…</sub> | Python | 906 | 6,703 | `agent-evaluation` `ai-agents` `ai-evals` `ai-gateway` |
+| 11 | [sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)<br><sub>Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding Link…</sub> | Python | 71 | 7,481 | `agent-skill` `agent-skills` `ai-agents` `ai-content` |
+| 12 | [meta/astryx](https://github.com/meta/astryx)<br><sub>An open source design system that's fully customizable and agent ready</sub> | TypeScript | 183 | 37,962 | – |
+| 14 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU)<br><sub>Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for yo…</sub> | Python | 71 | 86,618 | `ai4science` `document-analysis` `docx` `extract-data` |
+| 15 | [agegr/pi-web](https://github.com/agegr/pi-web)<br><sub>Web UI for the pi coding agent</sub> | TypeScript | 157 | 9,405 | – |
 
 ### 📊 This week so far · 2026-W52
 
 #### Summary
 
-- **43** distinct AI repos trended over 6 day(s) (last week: 26)
-- AI share of all trending slots: **75%** (+8 pts vs last week)
-- Dominant language: **Python** (42% of AI repos)
-- Rising topics: `react` (+5), `agents` (+4), `claude-code` (+4), `agent-skills` (+3), `claude` (+3)
-- New this week: `react`, `agents`, `coding-agent`, `terminal`, `deepseek`, `tui`
+- **49** distinct AI repos trended over 7 day(s) (last week: 26)
+- AI share of all trending slots: **77%** (+9 pts vs last week)
+- Dominant language: **Python** (43% of AI repos)
+- Rising topics: `claude-code` (+5), `react` (+5), `agent-skills` (+4), `agents` (+4), `claude` (+3)
+- New this week: `react`, `agents`, `coding-agent`, `terminal`, `llm-evaluation`, `prompt-engineering`
 
 #### Languages
 
@@ -42,12 +43,12 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 
 | Language | Repos | Share | Last week |
 |---|--:|--:|--:|
-| Python | 18 | 42% | 10 |
-| TypeScript | 10 | 23% | 3 |
-| Rust | 4 | 9% | 2 |
-| JavaScript | 3 | 7% | 3 |
-| C++ | 2 | 5% | 0 |
-| HTML | 2 | 5% | 1 |
+| Python | 21 | 43% | 10 |
+| TypeScript | 13 | 27% | 3 |
+| Rust | 4 | 8% | 2 |
+| JavaScript | 3 | 6% | 3 |
+| C++ | 2 | 4% | 0 |
+| HTML | 2 | 4% | 1 |
 | C | 1 | 2% | 1 |
 | Go | 1 | 2% | 1 |
 | MDX | 1 | 2% | 0 |
@@ -60,36 +61,36 @@ Every morning a GitHub Actions workflow reads the GitHub trending page, looks up
 | Topic | Repos this week |
 |---|--:|
 | `mcp` | 11 |
-| `claude-code` | 10 |
-| `agent-skills` | 7 |
-| `ai-agents` | 6 |
+| `claude-code` | 11 |
+| `agent-skills` | 8 |
+| `ai-agents` | 8 |
 | `claude` | 6 |
 | `openai` | 5 |
 | `react` | 5 |
+| `claude-skills` | 4 |
 | `rust` | 4 |
 | `ai-agent` | 4 |
 | `agents` | 4 |
 | `codex` | 4 |
-| `claude-skills` | 3 |
 
 #### Most persistent AI repos
 
 | Repo | Language | Days trending | Stars gained | Total stars |
 |---|---|--:|--:|--:|
-| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 4 | 4,894 | 172,132 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Python | 5 | 6,193 | 173,387 |
+| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 5 | 1,823 | 62,033 |
+| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 4 | 4,721 | 13,362 |
 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | Rust | 4 | 2,501 | 14,349 |
-| [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Go | 4 | 1,390 | 61,408 |
 | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | Python | 3 | 7,144 | 12,646 |
 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | TypeScript | 3 | 5,244 | 10,912 |
-| [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer) | Python | 3 | 3,341 | 11,953 |
 | [openhackai/OpenHack](https://github.com/openhackai/OpenHack) | TypeScript | 3 | 2,734 | 5,287 |
 | [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | Python | 3 | 2,194 | 54,408 |
+| [google-gemini/demolab](https://github.com/google-gemini/demolab) | JavaScript | 3 | 2,170 | 10,940 |
 | [earendil-works/pi](https://github.com/earendil-works/pi) | TypeScript | 3 | 1,269 | 129,571 |
-| [1jehuang/jcode](https://github.com/1jehuang/jcode) | Rust | 3 | 960 | 23,826 |
 
 ➡️ Last full weekly analysis: [2026-W51](reports/weekly/2026-W51.md) · [all reports](reports/weekly)
 
-_Tracking since 2026-10-01 · 85 day(s) of data · [raw data](data/trending.csv)_
+_Tracking since 2026-10-01 · 86 day(s) of data · [raw data](data/trending.csv)_
 <!-- TRACKER_END -->
 
 ## How it works
